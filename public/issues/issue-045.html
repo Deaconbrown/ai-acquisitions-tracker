@@ -1,0 +1,1393 @@
+<!DOCTYPE html>
+
+
+
+
+
+
+
+<html lang="en">
+
+
+
+
+
+
+
+<head>
+
+
+
+
+
+
+
+  <meta charset="UTF-8">
+
+
+
+
+
+
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+
+
+
+
+
+  <title>Senal AI, Issue 45 · 07 Dec to 14 Dec 2026</title>
+
+
+
+
+
+
+
+  <meta name="description" content="Weekly AI acquisition intelligence. Issue 45, 07 Dec to 14 Dec 2026.">
+
+
+
+
+
+
+
+  <style>
+
+
+
+
+
+
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+
+
+
+
+
+
+    body { background: #0d0f0d; font-family: system-ui, -apple-system, sans-serif; color: #e8e8e8; }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    .sn-nav { display: flex; align-items: center; justify-content: space-between; padding: 18px 40px; border-bottom: 1px solid #39ff1422; background: #0d0f0ddd; }
+
+
+
+
+
+
+
+    .sn-logo { font-size: 18px; font-weight: 700; letter-spacing: 0.18em; color: #39ff14; text-transform: uppercase; text-decoration: none; }
+
+
+
+
+
+
+
+    .sn-logo span { color: #e8e8e8; font-weight: 400; }
+
+
+
+
+
+
+
+    .sn-nav-links { display: flex; gap: 28px; font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; }
+
+
+
+
+
+
+
+    .sn-nav-links a { color: #666; text-decoration: none; }
+
+
+
+
+
+
+
+    .sn-nav-links a:hover { color: #39ff14; }
+
+
+
+
+
+
+
+    .sn-subscribe-btn { background: #39ff14; color: #0d0f0d; border: none; padding: 8px 18px; font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; cursor: pointer; border-radius: 2px; text-decoration: none; }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    .sn-issue-header { max-width: 860px; margin: 0 auto; padding: 40px 40px 0; }
+
+
+
+
+
+
+
+    .sn-issue-meta { font-size: 10px; letter-spacing: 0.25em; color: #39ff14; text-transform: uppercase; margin-bottom: 10px; }
+
+
+
+
+
+
+
+    .sn-issue-title { font-size: 13px; color: #444; }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    .sn-section { padding: 32px 40px; max-width: 860px; margin: 0 auto; }
+
+
+
+
+
+
+
+    .sn-section-label { font-size: 10px; letter-spacing: 0.25em; color: #39ff14; text-transform: uppercase; margin-bottom: 22px; padding-bottom: 10px; border-bottom: 1px solid #39ff1420; }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    .sn-lead-card { background: #0f110f; border: 1px solid #39ff141a; border-left: 3px solid #39ff14; padding: 26px 30px; margin-bottom: 14px; border-radius: 2px; }
+
+
+
+
+
+
+
+    .sn-issue-tag { font-size: 10px; color: #39ff14; letter-spacing: 0.2em; text-transform: uppercase; margin-bottom: 10px; }
+
+
+
+
+
+
+
+    .sn-lead-title { font-size: 20px; font-weight: 600; color: #efefef; line-height: 1.35; margin-bottom: 6px; }
+
+
+
+
+
+
+
+    .sn-lead-source { font-size: 11px; color: #39ff1455; margin-bottom: 14px; }
+
+
+
+
+
+
+
+    .sn-lead-source a { color: #39ff1488; text-decoration: none; }
+
+
+
+
+
+
+
+    .sn-lead-source a:hover { color: #39ff14; }
+
+
+
+
+
+
+
+    .sn-lead-body p { font-size: 14px; color: #777; line-height: 1.8; margin-bottom: 14px; }
+
+
+
+
+
+
+
+    .sn-lead-body p:last-child { margin-bottom: 18px; }
+
+
+
+
+
+
+
+    .sn-read-link { font-size: 11px; color: #39ff14; letter-spacing: 0.12em; text-transform: uppercase; text-decoration: none; }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    .sn-story-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+
+
+
+
+
+
+
+    @media (max-width: 600px) { .sn-story-grid { grid-template-columns: 1fr; } }
+
+
+
+
+
+
+
+    .sn-story-card { background: #0f110f; border: 1px solid #1a1e1a; padding: 16px 18px; border-radius: 2px; }
+
+
+
+
+
+
+
+    .sn-story-tag { font-size: 10px; color: #39ff1466; letter-spacing: 0.15em; text-transform: uppercase; margin-bottom: 6px; }
+
+
+
+
+
+
+
+    .sn-story-title { font-size: 13px; font-weight: 500; color: #bbb; line-height: 1.45; margin-bottom: 5px; }
+
+
+
+
+
+
+
+    .sn-story-byline { font-size: 11px; color: #3a3a3a; margin-bottom: 2px; }
+
+
+
+
+
+
+
+    .sn-story-byline a { color: #39ff1455; text-decoration: none; }
+
+
+
+
+
+
+
+    .sn-story-byline a:hover { color: #39ff14; }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    .sn-watch { background: #0f110f; border: 1px solid #1a1e1a; border-top: 1px solid #39ff1430; padding: 22px 28px; border-radius: 2px; margin-top: 14px; }
+
+
+
+
+
+
+
+    .sn-watch-label { font-size: 10px; color: #39ff14; letter-spacing: 0.2em; text-transform: uppercase; margin-bottom: 8px; }
+
+
+
+
+
+
+
+    .sn-watch-body { font-size: 14px; color: #666; line-height: 1.8; }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    .sn-kofi-strip { max-width: 860px; margin: 0 auto; padding: 0 40px 24px; }
+
+
+
+
+
+
+
+    .sn-kofi-inner { border: 1px solid #39ff1420; padding: 18px 26px; display: flex; align-items: center; justify-content: space-between; border-radius: 2px; background: #090b09; gap: 20px; }
+
+
+
+
+
+
+
+    .sn-kofi-text { font-size: 13px; color: #555; }
+
+
+
+
+
+
+
+    .sn-kofi-btn { background: transparent; border: 1px solid #39ff1455; color: #39ff14; padding: 8px 20px; font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; cursor: pointer; border-radius: 2px; font-weight: 600; text-decoration: none; white-space: nowrap; }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    .sn-disclaimer { max-width: 860px; margin: 0 auto; padding: 20px 40px 24px; font-size: 11px; color: #2e2e2e; line-height: 1.8; border-top: 1px solid #111; }
+
+
+
+
+
+
+
+    .sn-footer { border-top: 1px solid #111; padding: 18px 40px; display: flex; align-items: center; justify-content: space-between; font-size: 10px; color: #2e2e2e; text-transform: uppercase; letter-spacing: 0.1em; max-width: 860px; margin: 0 auto; }
+
+
+
+
+
+
+
+  </style>
+
+
+
+
+
+
+
+</head>
+
+
+
+
+
+
+
+<body>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<nav class="sn-nav">
+
+
+
+
+
+
+
+  <a class="sn-logo" href="/">SEÑAL<span> AI</span></a>
+
+
+
+
+
+
+
+  <div class="sn-nav-links">
+
+
+
+
+
+
+
+    <a href="/archive">Archive</a>
+
+
+
+
+
+
+
+    <a href="/about">About</a>
+
+
+
+
+
+
+
+  </div>
+
+
+
+
+
+
+
+  <a class="sn-subscribe-btn" href="/#subscribe">Subscribe free</a>
+
+
+
+
+
+
+
+</nav>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="sn-issue-header">
+
+
+
+
+
+
+
+  <div class="sn-issue-meta">Issue 45 · 07 Dec to 14 Dec 2026</div>
+
+
+
+
+
+
+
+  <div class="sn-issue-title">AI acquisition intelligence, every Monday and Friday</div>
+
+
+
+
+
+
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="sn-section">
+
+
+
+
+
+
+
+  <div class="sn-section-label">Lead story</div>
+
+
+
+
+
+
+
+  <div class="sn-lead-card">
+
+
+
+
+
+
+
+    <div class="sn-issue-tag">This week's biggest deal</div>
+
+
+
+
+
+
+
+    <div class="sn-lead-title">Oura Closes $625M Cash Acquisition of AI Primary Care Startup Counsel Health</div>
+
+
+
+
+
+
+
+    <div class="sn-lead-source">Reported by <a href="https://news.google.com/rss/articles/CBMipAFBVV95cUxOVlpDVENCckxNdzJHZjY3MFE2SGg3NThoRDJlX0dLV05nbTl5WEkweUQ0WDhhS2FjN2RFVVY2cGRqaVRDek5PMVJsWUF6S0lROFdadEQ1R0VJUk9tSDkxaVRYME9nZHVXR1puQk5jcjNzTFlZRVVIcFNDYWRFbmd1MVA2dVBnSGtROTUxdUFidF9JZnBpY3JwdjZ3aTBkeVRTbEV3Wg?oc=5" target="_blank" rel="noopener">AI Weekly →</a></div>
+
+
+
+
+
+
+
+    <div class="sn-lead-body"><p>This week's largest deal sees Oura, a major player in wearable health tech, acquiring AI primary care startup Counsel Health for $625 million. This significant acquisition signals a broader trend of established technology companies moving into the healthcare space by integrating AI capabilities. The strategic logic is clear: Oura aims to leverage AI to enhance its existing health tracking ecosystem, potentially offering more sophisticated diagnostics and personalized care. This move could redefine the competitive landscape for both consumer health technology and digital health services.</p></div>
+
+
+
+
+
+
+
+    <a class="sn-read-link" href="https://news.google.com/rss/articles/CBMipAFBVV95cUxOVlpDVENCckxNdzJHZjY3MFE2SGg3NThoRDJlX0dLV05nbTl5WEkweUQ0WDhhS2FjN2RFVVY2cGRqaVRDek5PMVJsWUF6S0lROFdadEQ1R0VJUk9tSDkxaVRYME9nZHVXR1puQk5jcjNzTFlZRVVIcFNDYWRFbmd1MVA2dVBnSGtROTUxdUFidF9JZnBpY3JwdjZ3aTBkeVRTbEV3Wg?oc=5" target="_blank" rel="noopener">Read original article →</a>
+
+
+
+
+
+
+
+  </div>
+
+
+
+
+
+
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="sn-section">
+
+
+
+
+
+
+
+  <div class="sn-section-label">The week's deals</div>
+
+
+
+
+
+
+
+  <div class="sn-story-grid">
+
+
+
+
+
+
+
+    
+
+
+
+
+
+
+
+        <div class="sn-story-card">
+
+
+
+
+
+
+
+          <div class="sn-story-tag">Other</div>
+
+
+
+
+
+
+
+          <div class="sn-story-title">AI Korea Acquires Factory in Indiana</div>
+
+
+
+
+
+
+
+          <div class="sn-story-byline"><a href="https://news.google.com/rss/articles/CBMie0FVX3lxTE14b2o3ai11Y1c0YXhDelVTU0VVZjBHbkczcUJrcGRDUjNVSndrVUZJSkczS0FXRDB1QnhudTJPWWlXRUNCSnYyR0JuTUtzN013dnkxQ0pwa3RuNnp1S1I0c29RODVvMFFWS2NGc3dFLTg4ZHhaV3JZd1ZjNA?oc=5" target="_blank" rel="noopener">ì•„ì‹œì•„ê²½ì œ →</a></div>
+
+
+
+
+
+
+
+          <div class="sn-story-byline">Today</div>
+
+
+
+
+
+
+
+        </div>
+
+
+
+
+
+
+
+        <div class="sn-story-card">
+
+
+
+
+
+
+
+          <div class="sn-story-tag">Infrastructure</div>
+
+
+
+
+
+
+
+          <div class="sn-story-title">GridAI Power's (GRDX) Pronghorn Acquisition Opens a New Route Into the AI Data Center Energy Market</div>
+
+
+
+
+
+
+
+          <div class="sn-story-byline"><a href="https://news.google.com/rss/articles/CBMingFBVV95cUxOdUF4NE1NakEwR0poMGE2TTdFOElmX2NYQlVQLVJiZDl3dkRVNWFNeElhdVZnYWpVMUZ2Qy0wdVJSVzRNTm9QelFWSy1Lck9pX3RxbHl2ZkpNV2QtSUJfRHBtWHBTQWJGajl5QnBLX0dPRDZiLWV6dzFVVGRJbEloNjNUQ25sYzV2dlNFbTcxSHR1dzlqbVFTQk9zLUd4QQ?oc=5" target="_blank" rel="noopener">Yahoo Finance →</a></div>
+
+
+
+
+
+
+
+          <div class="sn-story-byline">Today</div>
+
+
+
+
+
+
+
+        </div>
+
+
+
+
+
+
+
+        <div class="sn-story-card">
+
+
+
+
+
+
+
+          <div class="sn-story-tag">Other</div>
+
+
+
+
+
+
+
+          <div class="sn-story-title">Kofile Technologies Acquires Neubus To Expand AI-Powered Government Information Management Solutions</div>
+
+
+
+
+
+
+
+          <div class="sn-story-byline"><a href="https://news.google.com/rss/articles/CBMivAFBVV95cUxNcDkxcFpDeXJZcGVFZlpncjROT2MyUE9UMFlnX0xuRF9kQ2tVaEVteERKY0EwRXZtV0E0eXNYc1BIQmxFTGtKT09nSzNiOHgzR0JHUTMtcTladWdoUmpZdGJIUEhGQWxhQ2FWTjMtdWpYUW9jNDFlYm1ZYUhiT3RCMWREcl9Bc1hYTlhzdFU0Y3ZQa1JzR2g5SjlieGdBYkVDVkxKWFU4N0FyV2NaZWtaMXBKWnhKTC12R0hnTA?oc=5" target="_blank" rel="noopener">Pulse 2.0 →</a></div>
+
+
+
+
+
+
+
+          <div class="sn-story-byline">Today</div>
+
+
+
+
+
+
+
+        </div>
+
+
+
+
+
+
+
+        <div class="sn-story-card">
+
+
+
+
+
+
+
+          <div class="sn-story-tag">Other</div>
+
+
+
+
+
+
+
+          <div class="sn-story-title">CargoSprint Acquires MyCartage To Expand AI-Powered Air Cargo Logistics Platform</div>
+
+
+
+
+
+
+
+          <div class="sn-story-byline"><a href="https://news.google.com/rss/articles/CBMiogFBVV95cUxNNXdvUzBqREg5XzgyN2F4SGtnblNxMjhjSG9tTmh3WFp4UlpiVVU0YlVrcGVOLXFqSktsaVRlUnpCR0w2MGJMUTlYeHZjb1VKS1JNaWthRTlnNWtyalNVTUpuM0hYRy1DenhWMG1PZ2FfYmIzTG5TendBNmhiVEE5MVBxQmEtMnFlemtPVjdnM2FvMnkySFBPS2VOZDgzb2szamc?oc=5" target="_blank" rel="noopener">Pulse 2.0 →</a></div>
+
+
+
+
+
+
+
+          <div class="sn-story-byline">Today</div>
+
+
+
+
+
+
+
+        </div>
+
+
+
+
+
+
+
+        <div class="sn-story-card">
+
+
+
+
+
+
+
+          <div class="sn-story-tag">Other</div>
+
+
+
+
+
+
+
+          <div class="sn-story-title">WhiteHawk Minerals closes $41.5M Marcellus royalty acquisition</div>
+
+
+
+
+
+
+
+          <div class="sn-story-byline"><a href="https://news.google.com/rss/articles/CBMixgFBVV95cUxQTFNNVDNPa0tIczJRWjM0YWJoRGJPbHdfdUZuazB0amFjMXI5VktlVGJYN1hyenlBZm51Tk13Rkp6ckR4X082RC1taG80eGpxRUlzc2t1UWZKZllSLXdINFlRTExWZWV5VWZlRjZoT1lKczlEampqVFhFME9WdTc1VHNZNG1GZFhoNWtSTGRKa3dncjYtWmZhVVI0MzFQaXNXVEdfX3RSbW9mR1BrYmdzVHVGeFRLOXQ0R25oN3dwVlE5REkxWWc?oc=5" target="_blank" rel="noopener">MLQ.ai →</a></div>
+
+
+
+
+
+
+
+          <div class="sn-story-byline">Today</div>
+
+
+
+
+
+
+
+        </div>
+
+
+
+
+
+
+
+        <div class="sn-story-card">
+
+
+
+
+
+
+
+          <div class="sn-story-tag">Other</div>
+
+
+
+
+
+
+
+          <div class="sn-story-title">Nscale and Anyscale End Acquisition Agreement and Announce New Strategic Partnership | Nscale</div>
+
+
+
+
+
+
+
+          <div class="sn-story-byline"><a href="https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcEtHN1ZvcGVDWlF0TFhWXzhIOWJTYWtEdXRSQnpWYkViZFdvaE16eEZKR3hDbXR6Z0RsTlRpZXZRLUpQaFV3YmRNNnN5dFBqZXp6TkhiN3hWZVhRSFUydG5XOU1UQWU2Z3hQa2dKVF9UbFZDTXZtM0IwbHItZ1h1dktMQTVBWWppTE5Z?oc=5" target="_blank" rel="noopener">Nscale →</a></div>
+
+
+
+
+
+
+
+          <div class="sn-story-byline">1 day ago</div>
+
+
+
+
+
+
+
+        </div>
+
+
+
+
+
+
+
+        <div class="sn-story-card">
+
+
+
+
+
+
+
+          <div class="sn-story-tag">Infrastructure</div>
+
+
+
+
+
+
+
+          <div class="sn-story-title">MRVL - Marvell at $154: An Undervalued AI Infrastructure Giant or a Risky Acquisition Story?</div>
+
+
+
+
+
+
+
+          <div class="sn-story-byline"><a href="https://news.google.com/rss/articles/CBMimAJBVV95cUxQNEFXTF9xaTY2a0NwaU9xY1dRcTZpaDNtekhpRndrS00tdmVRN0hkamloa2FQUUFIMjBpUWU5ZzVPeFRyTE1RWEpuSXNOaktJNklYRDNITGlIdnRBMDNKSzlSUEdCWjVHaUZNZzFDRF9DNTBJcWJyOUhrSkJsU083a0s3UXBFUnNKOGxGYlBxTHhWX2gxdW1jQ0hpQmRoNW9ZeDJlUjByVVBoSDhPellEZUxZajgyMG14c3hFdkJpZDBnOUhHMjZJWWlGUjhzaWRFRUlYYmFUem1GcWNCbHJXdjFpNVIzS0czM0NqOVpIS3lkclJQNjU4UENVLUozaWZIeFpsLWpjZW04NE5TSHhiYTU4UkJraWFT?oc=5" target="_blank" rel="noopener">Simply Wall St →</a></div>
+
+
+
+
+
+
+
+          <div class="sn-story-byline">1 day ago</div>
+
+
+
+
+
+
+
+        </div>
+
+
+
+
+
+
+
+        <div class="sn-story-card">
+
+
+
+
+
+
+
+          <div class="sn-story-tag">Other</div>
+
+
+
+
+
+
+
+          <div class="sn-story-title">Veritas Capital Completes Acquisition Of BGIS To Expand Mission-Critical Facilities Management And AI Capabilities</div>
+
+
+
+
+
+
+
+          <div class="sn-story-byline"><a href="https://news.google.com/rss/articles/CBMizwFBVV95cUxQUmRoNlN6VWdZWF9xd3QxWVJYQ3otQ3dCSW5rOWJWTnJSeW1UekZPbTNFWWNNRXJOR1dSUC1RYl9Ec24xR25iWXpyWHdidnlrX0JuWjVTbDAwV2djZDVOSTExNEM4YjhvdEJSejhZZVdMT1dZTmJEajZhTU5YRDVULXhCZzJXRDRqOFBPc3p2RGhWb1R3QUJ6RUtCdXFoVzg1YVhUNFUzVkxXLVZ0OHdzQWsxLWl6Q3Btb2tjYnRyX1hrYlBQc1NyOEZ4RlhJR3M?oc=5" target="_blank" rel="noopener">Pulse 2.0 →</a></div>
+
+
+
+
+
+
+
+          <div class="sn-story-byline">1 day ago</div>
+
+
+
+
+
+
+
+        </div>
+
+
+
+
+
+
+
+        <div class="sn-story-card">
+
+
+
+
+
+
+
+          <div class="sn-story-tag">Other</div>
+
+
+
+
+
+
+
+          <div class="sn-story-title">Factorial acquires Kenjo and Agyn to bring AI to German industry and launches the Factorial AI Lab</div>
+
+
+
+
+
+
+
+          <div class="sn-story-byline"><a href="https://news.google.com/rss/articles/CBMixwFBVV95cUxPMGwxNy1XLTdwZS0xa3FqeWFLOVNPd1ZpQmlSR055R05tYXh2QjA5ekNRWUpRU3NRckNfWkhjM3RqNHpzM01xWkhhcVR1S3VJTmxHOXNXNXMtRWxsbDY5ekZOZmxkNTNJRld5TnNSS1Fic0ZsSWZzaXpFRTNOd3JWSkFNYWtsNTBzTU9ZV0NOcjVhTERxRWNDM3pvMmh2MGQ5aHJFdmcwZTF5OTNBeHpZdTlqT2FGaURQdU4xRlFPZ1RmRmhnaXhF?oc=5" target="_blank" rel="noopener">BeBeez International →</a></div>
+
+
+
+
+
+
+
+          <div class="sn-story-byline">1 day ago</div>
+
+
+
+
+
+
+
+        </div>
+
+
+
+
+
+
+
+        <div class="sn-story-card">
+
+
+
+
+
+
+
+          <div class="sn-story-tag">Other</div>
+
+
+
+
+
+
+
+          <div class="sn-story-title">Oura Closes $625M Cash Acquisition of AI Primary Care Startup Counsel Health</div>
+
+
+
+
+
+
+
+          <div class="sn-story-byline"><a href="https://news.google.com/rss/articles/CBMipAFBVV95cUxOVlpDVENCckxNdzJHZjY3MFE2SGg3NThoRDJlX0dLV05nbTl5WEkweUQ0WDhhS2FjN2RFVVY2cGRqaVRDek5PMVJsWUF6S0lROFdadEQ1R0VJUk9tSDkxaVRYME9nZHVXR1puQk5jcjNzTFlZRVVIcFNDYWRFbmd1MVA2dVBnSGtROTUxdUFidF9JZnBpY3JwdjZ3aTBkeVRTbEV3Wg?oc=5" target="_blank" rel="noopener">AI Weekly →</a></div>
+
+
+
+
+
+
+
+          <div class="sn-story-byline">1 day ago</div>
+
+
+
+
+
+
+
+        </div>
+
+
+
+
+
+
+
+  </div>
+
+
+
+
+
+
+
+  <div class="sn-watch">
+
+
+
+
+
+
+
+    <div class="sn-watch-label">What to watch</div>
+
+
+
+
+
+
+
+    <div class="sn-watch-body">This week demonstrates a clear pattern of AI integration across diverse sectors, from healthcare and logistics to manufacturing and government services. Companies are actively acquiring AI capabilities to enhance existing operations and enter new markets. The significant investment in AI within healthcare, as seen with Oura's acquisition, suggests a growing focus on leveraging AI for personalized services and diagnostics. We will likely see continued consolidation as companies seek to build comprehensive AI-driven platforms.</div>
+
+
+
+
+
+
+
+  </div>
+
+
+
+
+
+
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="sn-kofi-strip">
+
+
+
+
+
+
+
+  <div class="sn-kofi-inner">
+
+
+
+
+
+
+
+    <div class="sn-kofi-text">Senal AI is free. If it is useful, you can support it.</div>
+
+
+
+
+
+
+
+    <a class="sn-kofi-btn" href="https://ko-fi.com/senaiai" target="_blank" rel="noopener">Support on Ko-fi</a>
+
+
+
+
+
+
+
+  </div>
+
+
+
+
+
+
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="sn-disclaimer">
+
+
+
+
+
+
+
+  Senal AI provides original analysis and commentary on news reported elsewhere. All source articles remain the property of their respective publishers and authors. Senal AI does not claim credit for any original reporting. Stories are linked directly to their source. This newsletter is independently produced and is not affiliated with any of the companies or publications mentioned.
+
+
+
+
+
+
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="sn-footer">
+
+
+
+
+
+
+
+  <div>© 2026 Senal AI</div>
+
+
+
+
+
+
+
+  <div>senalai.com · weekly AI acquisition intelligence</div>
+
+
+
+
+
+
+
+  <a href="https://buttondown.com/senaiai/unsubscribe" style="color: #2e2e2e; text-decoration: none;">Unsubscribe</a>
+
+
+
+
+
+
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+
+
+
+
+
+
+
+</html>
