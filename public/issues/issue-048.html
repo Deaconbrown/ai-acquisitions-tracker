@@ -1,0 +1,1345 @@
+<!DOCTYPE html>
+
+
+
+
+
+
+
+<html lang="en">
+
+
+
+
+
+
+
+<head>
+
+
+
+
+
+
+
+  <meta charset="UTF-8">
+
+
+
+
+
+
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+
+
+
+
+
+  <title>Senal AI, Issue 48 · 18 Dec to 25 Dec 2026</title>
+
+
+
+
+
+
+
+  <meta name="description" content="Weekly AI acquisition intelligence. Issue 48, 18 Dec to 25 Dec 2026.">
+
+
+
+
+
+
+
+  <style>
+
+
+
+
+
+
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+
+
+
+
+
+
+    body { background: #0d0f0d; font-family: system-ui, -apple-system, sans-serif; color: #e8e8e8; }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    .sn-nav { display: flex; align-items: center; justify-content: space-between; padding: 18px 40px; border-bottom: 1px solid #39ff1422; background: #0d0f0ddd; }
+
+
+
+
+
+
+
+    .sn-logo { font-size: 18px; font-weight: 700; letter-spacing: 0.18em; color: #39ff14; text-transform: uppercase; text-decoration: none; }
+
+
+
+
+
+
+
+    .sn-logo span { color: #e8e8e8; font-weight: 400; }
+
+
+
+
+
+
+
+    .sn-nav-links { display: flex; gap: 28px; font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; }
+
+
+
+
+
+
+
+    .sn-nav-links a { color: #666; text-decoration: none; }
+
+
+
+
+
+
+
+    .sn-nav-links a:hover { color: #39ff14; }
+
+
+
+
+
+
+
+    .sn-subscribe-btn { background: #39ff14; color: #0d0f0d; border: none; padding: 8px 18px; font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; cursor: pointer; border-radius: 2px; text-decoration: none; }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    .sn-issue-header { max-width: 860px; margin: 0 auto; padding: 40px 40px 0; }
+
+
+
+
+
+
+
+    .sn-issue-meta { font-size: 10px; letter-spacing: 0.25em; color: #39ff14; text-transform: uppercase; margin-bottom: 10px; }
+
+
+
+
+
+
+
+    .sn-issue-title { font-size: 13px; color: #444; }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    .sn-section { padding: 32px 40px; max-width: 860px; margin: 0 auto; }
+
+
+
+
+
+
+
+    .sn-section-label { font-size: 10px; letter-spacing: 0.25em; color: #39ff14; text-transform: uppercase; margin-bottom: 22px; padding-bottom: 10px; border-bottom: 1px solid #39ff1420; }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    .sn-lead-card { background: #0f110f; border: 1px solid #39ff141a; border-left: 3px solid #39ff14; padding: 26px 30px; margin-bottom: 14px; border-radius: 2px; }
+
+
+
+
+
+
+
+    .sn-issue-tag { font-size: 10px; color: #39ff14; letter-spacing: 0.2em; text-transform: uppercase; margin-bottom: 10px; }
+
+
+
+
+
+
+
+    .sn-lead-title { font-size: 20px; font-weight: 600; color: #efefef; line-height: 1.35; margin-bottom: 6px; }
+
+
+
+
+
+
+
+    .sn-lead-source { font-size: 11px; color: #39ff1455; margin-bottom: 14px; }
+
+
+
+
+
+
+
+    .sn-lead-source a { color: #39ff1488; text-decoration: none; }
+
+
+
+
+
+
+
+    .sn-lead-source a:hover { color: #39ff14; }
+
+
+
+
+
+
+
+    .sn-lead-body p { font-size: 14px; color: #777; line-height: 1.8; margin-bottom: 14px; }
+
+
+
+
+
+
+
+    .sn-lead-body p:last-child { margin-bottom: 18px; }
+
+
+
+
+
+
+
+    .sn-read-link { font-size: 11px; color: #39ff14; letter-spacing: 0.12em; text-transform: uppercase; text-decoration: none; }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    .sn-story-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+
+
+
+
+
+
+
+    @media (max-width: 600px) { .sn-story-grid { grid-template-columns: 1fr; } }
+
+
+
+
+
+
+
+    .sn-story-card { background: #0f110f; border: 1px solid #1a1e1a; padding: 16px 18px; border-radius: 2px; }
+
+
+
+
+
+
+
+    .sn-story-tag { font-size: 10px; color: #39ff1466; letter-spacing: 0.15em; text-transform: uppercase; margin-bottom: 6px; }
+
+
+
+
+
+
+
+    .sn-story-title { font-size: 13px; font-weight: 500; color: #bbb; line-height: 1.45; margin-bottom: 5px; }
+
+
+
+
+
+
+
+    .sn-story-byline { font-size: 11px; color: #3a3a3a; margin-bottom: 2px; }
+
+
+
+
+
+
+
+    .sn-story-byline a { color: #39ff1455; text-decoration: none; }
+
+
+
+
+
+
+
+    .sn-story-byline a:hover { color: #39ff14; }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    .sn-watch { background: #0f110f; border: 1px solid #1a1e1a; border-top: 1px solid #39ff1430; padding: 22px 28px; border-radius: 2px; margin-top: 14px; }
+
+
+
+
+
+
+
+    .sn-watch-label { font-size: 10px; color: #39ff14; letter-spacing: 0.2em; text-transform: uppercase; margin-bottom: 8px; }
+
+
+
+
+
+
+
+    .sn-watch-body { font-size: 14px; color: #666; line-height: 1.8; }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    .sn-kofi-strip { max-width: 860px; margin: 0 auto; padding: 0 40px 24px; }
+
+
+
+
+
+
+
+    .sn-kofi-inner { border: 1px solid #39ff1420; padding: 18px 26px; display: flex; align-items: center; justify-content: space-between; border-radius: 2px; background: #090b09; gap: 20px; }
+
+
+
+
+
+
+
+    .sn-kofi-text { font-size: 13px; color: #555; }
+
+
+
+
+
+
+
+    .sn-kofi-btn { background: transparent; border: 1px solid #39ff1455; color: #39ff14; padding: 8px 20px; font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; cursor: pointer; border-radius: 2px; font-weight: 600; text-decoration: none; white-space: nowrap; }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    .sn-disclaimer { max-width: 860px; margin: 0 auto; padding: 20px 40px 24px; font-size: 11px; color: #2e2e2e; line-height: 1.8; border-top: 1px solid #111; }
+
+
+
+
+
+
+
+    .sn-footer { border-top: 1px solid #111; padding: 18px 40px; display: flex; align-items: center; justify-content: space-between; font-size: 10px; color: #2e2e2e; text-transform: uppercase; letter-spacing: 0.1em; max-width: 860px; margin: 0 auto; }
+
+
+
+
+
+
+
+  </style>
+
+
+
+
+
+
+
+</head>
+
+
+
+
+
+
+
+<body>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<nav class="sn-nav">
+
+
+
+
+
+
+
+  <a class="sn-logo" href="/">SEÑAL<span> AI</span></a>
+
+
+
+
+
+
+
+  <div class="sn-nav-links">
+
+
+
+
+
+
+
+    <a href="/archive">Archive</a>
+
+
+
+
+
+
+
+    <a href="/about">About</a>
+
+
+
+
+
+
+
+  </div>
+
+
+
+
+
+
+
+  <a class="sn-subscribe-btn" href="/#subscribe">Subscribe free</a>
+
+
+
+
+
+
+
+</nav>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="sn-issue-header">
+
+
+
+
+
+
+
+  <div class="sn-issue-meta">Issue 48 · 18 Dec to 25 Dec 2026</div>
+
+
+
+
+
+
+
+  <div class="sn-issue-title">AI acquisition intelligence, every Monday and Friday</div>
+
+
+
+
+
+
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="sn-section">
+
+
+
+
+
+
+
+  <div class="sn-section-label">Lead story</div>
+
+
+
+
+
+
+
+  <div class="sn-lead-card">
+
+
+
+
+
+
+
+    <div class="sn-issue-tag">This week's biggest deal</div>
+
+
+
+
+
+
+
+    <div class="sn-lead-title">Proofpoint’s $6.3 Billion Acquisition of Varonis Wins Shareholder Approval, Strengthening the AI Cybersecurity Landscape.</div>
+
+
+
+
+
+
+
+    <div class="sn-lead-source">Reported by <a href="https://news.google.com/rss/articles/CBMi5AFBVV95cUxNV1NxYnFDYXhINGFXSUo5bTR1dzZnU3V1bC04S3BHUkxpZmlEQmhIQjRTODgzUXE1cTlTV3BWOGd5cUJVeHdxQ2Y0bnhBTFcxbnY1NlZQbHVhZVJ2cGNHaHBIcVBrcFo3Z0EwTVN0X2luX0FWVlNJdVBuSHRGV0RISklFQTB3TzVDSDF6cS1HcUN6bENjY19nX25ZTWJKcHRaN2dOY3FoYllKMmpoakFCTV9vU1pURVJFUzM3SUQwMzFlUDJnMzlCdm1CNWhSNThDYU1XWlR4TjFKSmRUUlRZZjFtMUQ?oc=5" target="_blank" rel="noopener">CXO Digitalpulse →</a></div>
+
+
+
+
+
+
+
+    <div class="sn-lead-body"><p>Proofpoint's substantial acquisition of Varonis, now approved by shareholders, signals a significant consolidation play in AI-powered cybersecurity. This deal brings together two major players, combining Varonis's expertise in data security and threat detection with Proofpoint's broader security platform. The strategic logic is clear: to create a more comprehensive solution for customers grappling with increasingly sophisticated AI-driven threats and the complexities of securing vast amounts of data.</p></div>
+
+
+
+
+
+
+
+    <a class="sn-read-link" href="https://news.google.com/rss/articles/CBMi5AFBVV95cUxNV1NxYnFDYXhINGFXSUo5bTR1dzZnU3V1bC04S3BHUkxpZmlEQmhIQjRTODgzUXE1cTlTV3BWOGd5cUJVeHdxQ2Y0bnhBTFcxbnY1NlZQbHVhZVJ2cGNHaHBIcVBrcFo3Z0EwTVN0X2luX0FWVlNJdVBuSHRGV0RISklFQTB3TzVDSDF6cS1HcUN6bENjY19nX25ZTWJKcHRaN2dOY3FoYllKMmpoakFCTV9vU1pURVJFUzM3SUQwMzFlUDJnMzlCdm1CNWhSNThDYU1XWlR4TjFKSmRUUlRZZjFtMUQ?oc=5" target="_blank" rel="noopener">Read original article →</a>
+
+
+
+
+
+
+
+  </div>
+
+
+
+
+
+
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="sn-section">
+
+
+
+
+
+
+
+  <div class="sn-section-label">The week's deals</div>
+
+
+
+
+
+
+
+  <div class="sn-story-grid">
+
+
+
+
+
+
+
+    
+
+
+
+
+
+
+
+        <div class="sn-story-card">
+
+
+
+
+
+
+
+          <div class="sn-story-tag">Other</div>
+
+
+
+
+
+
+
+          <div class="sn-story-title">SocialTrend AI Acquired by BLU Ridge; Heather Jackson Named CEO</div>
+
+
+
+
+
+
+
+          <div class="sn-story-byline"><a href="https://news.google.com/rss/articles/CBMiuAFBVV95cUxPaXN4czFnZXptN0t4TDdKejhsbVp0V0lXaWlwdlBWYm04OElzYTZYLTRxcnI1YXBMa2dTZjhac2lvdDVjWERsUVB3TWZjMU1tRXUwV3RUa0lOcFQ2RFZ0eVVCN1NEV0EwSm1FYVU3UVdBMERlVHRZQVY4TVNCbzU3emJpTFJrN050Z3lnTzRnZ0JSVlMzR01TNHhaSURjdUxYRHIyWWpuc1RmLUYwcFN1b1dyVWhESGZh?oc=5" target="_blank" rel="noopener">The Tennessean →</a></div>
+
+
+
+
+
+
+
+          <div class="sn-story-byline">Today</div>
+
+
+
+
+
+
+
+        </div>
+
+
+
+
+
+
+
+        <div class="sn-story-card">
+
+
+
+
+
+
+
+          <div class="sn-story-tag">Tooling</div>
+
+
+
+
+
+
+
+          <div class="sn-story-title">AI coding startup Factory acquires browser-agent maker Composite</div>
+
+
+
+
+
+
+
+          <div class="sn-story-byline"><a href="https://news.google.com/rss/articles/CBMigAFBVV95cUxPZk1Ib09jYUU3YWx1bHQtTEQ4dzIxS2YwOHhqdnpDcEZBYjJKYnllNWR4bFhHanEzNDB3Z2NxRXRzTlVURzlLQldTQVkwU0dxZFlpYXVsUzJucVZydkV6ekRlTnQtQ2VFUFhOWXBYeEZHd2VvaEViejZRV1J5azhsaQ?oc=5" target="_blank" rel="noopener">The Next Web →</a></div>
+
+
+
+
+
+
+
+          <div class="sn-story-byline">Today</div>
+
+
+
+
+
+
+
+        </div>
+
+
+
+
+
+
+
+        <div class="sn-story-card">
+
+
+
+
+
+
+
+          <div class="sn-story-tag">Other</div>
+
+
+
+
+
+
+
+          <div class="sn-story-title">CESC Limited Completes Six-Company ReNew Acquisition</div>
+
+
+
+
+
+
+
+          <div class="sn-story-byline"><a href="https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTGVkdDF1QTNCb3dRY3Y4OVNxNnhmQUR0b3FCZXlraTlCaGVyQXNCNkJ5OE54VDhrTDhrT29xQWRtYS1QcmZ1dm1tT2hJb0YybmVJX2U5SFVOMGZwYm5sNHd6cDVNRElnT0NRQlNkUUx5NXoxbkVkNzRLejhQWGtISDdiTEZ3bXM4?oc=5" target="_blank" rel="noopener">Multibagg AI →</a></div>
+
+
+
+
+
+
+
+          <div class="sn-story-byline">Today</div>
+
+
+
+
+
+
+
+        </div>
+
+
+
+
+
+
+
+        <div class="sn-story-card">
+
+
+
+
+
+
+
+          <div class="sn-story-tag">Other</div>
+
+
+
+
+
+
+
+          <div class="sn-story-title">The 10 Biggest Data Storage Stories Of 2026: From AI To Acquisitions And A Supply Crisis</div>
+
+
+
+
+
+
+
+          <div class="sn-story-byline"><a href="https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTjdvY3RJbEJKRk8xeXluZ2g2NjVkNGxlUDFBZlh5ajlWWENJa0U1Y1ZGdGsydXVfeGpra29sR1FGU1lreXc4Y3k4OHpvU1hBYkZwWmdmdzUtMmJuQnQ5WDJHOWhDQTNxTFNaSTFRcTVoQjBobURkb0hFdU1tM2o5d1RKS0F1OUVXbXU4T09PR0ZrYkZKQkw0TmpnNXI3M0FjNGdQTWdicGZLdUxBZzFFakEydWo5cjB4ZlA0ZnJDbm82S1U?oc=5" target="_blank" rel="noopener">CRN →</a></div>
+
+
+
+
+
+
+
+          <div class="sn-story-byline">Today</div>
+
+
+
+
+
+
+
+        </div>
+
+
+
+
+
+
+
+        <div class="sn-story-card">
+
+
+
+
+
+
+
+          <div class="sn-story-tag">Other</div>
+
+
+
+
+
+
+
+          <div class="sn-story-title">Dynamite Blockchain Acquires 10% Stake in SUBT3RRA</div>
+
+
+
+
+
+
+
+          <div class="sn-story-byline"><a href="https://news.google.com/rss/articles/CBMiogFBVV95cUxNZDA3ZEFBempaRnJGWmZXRGhNX1JQSWluVWVoWkhUZjVrRUVyb2x5YS1wN2o3NmQzY3FVT1NsaGt1RllLV0xQMm5wTUNZQkxJUVhiSHp0ekZFMDlLbzVjZ0VmMjNIN0FEVGY5YTR6MFpvYnJOMF9nM0NDUGtNdWNJSDVtd3RDM3IydnhrRXdVNnZ4T0RSYXBSdjJ3TDduR25nY2c?oc=5" target="_blank" rel="noopener">StockTitan →</a></div>
+
+
+
+
+
+
+
+          <div class="sn-story-byline">Today</div>
+
+
+
+
+
+
+
+        </div>
+
+
+
+
+
+
+
+        <div class="sn-story-card">
+
+
+
+
+
+
+
+          <div class="sn-story-tag">Infrastructure</div>
+
+
+
+
+
+
+
+          <div class="sn-story-title">Cohere completes merger with German company to grow sovereign AI capacity</div>
+
+
+
+
+
+
+
+          <div class="sn-story-byline"><a href="https://news.google.com/rss/articles/CBMid0FVX3lxTFBIRGFCR1N4NXhsRllSRHJjSWR6eFBlZl9VLXpWbEdURGJPdnd6emFESXV2bzljdl9fdE5oeENTRWFKNkRLNHdkeWlPdDZwTGtSZ3BDQU5taUZDc2dxM3V1UUdYV1MzVXZ2dHVFb050VDk5SDlsaVlR?oc=5" target="_blank" rel="noopener">Global News →</a></div>
+
+
+
+
+
+
+
+          <div class="sn-story-byline">Today</div>
+
+
+
+
+
+
+
+        </div>
+
+
+
+
+
+
+
+        <div class="sn-story-card">
+
+
+
+
+
+
+
+          <div class="sn-story-tag">Infrastructure</div>
+
+
+
+
+
+
+
+          <div class="sn-story-title">Nvidia Faces Credit Rating Pressure as AI Investment and Hugging Face Acquisition Reshape Its Strategy</div>
+
+
+
+
+
+
+
+          <div class="sn-story-byline"><a href="https://news.google.com/rss/articles/CBMixgFBVV95cUxNbFNHTmlmU0hiOWZydE90MTJWSmZra0I0UFpVZUs4TzVGZFpqTFh3eWtLcUprN2I3ZG9pLWRndzBKMlRPR0I3T2hscGNIYklISXBmTzNfc2hUNlZmVEptOWFVeVNWdGlTblZvT0hvSHpLRmRJVkRWMnJUNk9aUmktLUdhMmYxZEgyTVFMbGFFcFg0RzJhZXJSOWQ2VjdhUmR3Um1qSWV1a1BvVDQ0QnE5ajV5MUxiVVNxWWd4b1hHMjlPV0x3RWc?oc=5" target="_blank" rel="noopener">Tekedia →</a></div>
+
+
+
+
+
+
+
+          <div class="sn-story-byline">Today</div>
+
+
+
+
+
+
+
+        </div>
+
+
+
+
+
+
+
+        <div class="sn-story-card">
+
+
+
+
+
+
+
+          <div class="sn-story-tag">Tooling</div>
+
+
+
+
+
+
+
+          <div class="sn-story-title">SAP Eyes French Startup Pigment in Biggest Acquisition Since 2018</div>
+
+
+
+
+
+
+
+          <div class="sn-story-byline"><a href="https://news.google.com/rss/articles/CBMisAFBVV95cUxQbmE1STg5Wl93S25WQ2xncGNOdFRRMnpKZmY1Q0QtOGNTVnNSc2xoRkNxY1MwVUczc0xJS3ZZdHFaRkVMVHVMblpDWjNjOGYtbDJoWEtOcS1jUlhaalpJRWJtWmtVZlhhS2ZLZ0pSbTd3ZnRqWkJQRng5X1l4NlBXMmxyREdvMXo1ck5FMl9CY29fWWhTcm9pVjBTSlRzMDZHQ09KWHBQY0Y5bDBnNUJuOQ?oc=5" target="_blank" rel="noopener">Analytics India Magazine →</a></div>
+
+
+
+
+
+
+
+          <div class="sn-story-byline">1 day ago</div>
+
+
+
+
+
+
+
+        </div>
+
+
+
+
+
+
+
+        <div class="sn-story-card">
+
+
+
+
+
+
+
+          <div class="sn-story-tag">Tooling</div>
+
+
+
+
+
+
+
+          <div class="sn-story-title">ImagineAR Closes $30,000 Private Placement and Completes Amended Acquisition of Agentic AI Firm s3iai Inc.</div>
+
+
+
+
+
+
+
+          <div class="sn-story-byline"><a href="https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZEtJcHVVVnZUNnNNT25ldFZIWmhsLVptZmdoYS00d3BPa3hCUVdBRE1hNXRQN1lvOHphc1FmeGlxNThUZHBicE1nbjF2bGJ2UnF6TjFnZklXZXY2VVJIcm9QUmtybE1zSjhTeVNYUGc4SWp0dFJXdzd0MEUxcDIxLWJ0QUd4ZHFnWUJkd1VjaVd5VGtRa1p1cjRPNktEdDN0ZWlEaFRiaW9OdUVyY3M4bzhzdDU3NGFHZVU2c1pYSWllX3pJRW9sc0p0SGlqeDdtY3NRbHZ1clg?oc=5" target="_blank" rel="noopener">kalkine.ca →</a></div>
+
+
+
+
+
+
+
+          <div class="sn-story-byline">1 day ago</div>
+
+
+
+
+
+
+
+        </div>
+
+
+
+
+
+
+
+  </div>
+
+
+
+
+
+
+
+  <div class="sn-watch">
+
+
+
+
+
+
+
+    <div class="sn-watch-label">What to watch</div>
+
+
+
+
+
+
+
+    <div class="sn-watch-body">This week's acquisition activity highlights a trend towards consolidation, particularly in cybersecurity and specialized AI tooling. The significant Proofpoint-Varonis deal underscores the drive for comprehensive platforms capable of addressing complex, AI-driven threats. We'll continue to watch for further M&A that aims to integrate AI capabilities into existing enterprise solutions, as well as strategic tuck-in acquisitions by larger players seeking to bolster specific AI functionalities or market share.</div>
+
+
+
+
+
+
+
+  </div>
+
+
+
+
+
+
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="sn-kofi-strip">
+
+
+
+
+
+
+
+  <div class="sn-kofi-inner">
+
+
+
+
+
+
+
+    <div class="sn-kofi-text">Senal AI is free. If it is useful, you can support it.</div>
+
+
+
+
+
+
+
+    <a class="sn-kofi-btn" href="https://ko-fi.com/senaiai" target="_blank" rel="noopener">Support on Ko-fi</a>
+
+
+
+
+
+
+
+  </div>
+
+
+
+
+
+
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="sn-disclaimer">
+
+
+
+
+
+
+
+  Senal AI provides original analysis and commentary on news reported elsewhere. All source articles remain the property of their respective publishers and authors. Senal AI does not claim credit for any original reporting. Stories are linked directly to their source. This newsletter is independently produced and is not affiliated with any of the companies or publications mentioned.
+
+
+
+
+
+
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="sn-footer">
+
+
+
+
+
+
+
+  <div>© 2026 Senal AI</div>
+
+
+
+
+
+
+
+  <div>senalai.com · weekly AI acquisition intelligence</div>
+
+
+
+
+
+
+
+  <a href="https://buttondown.com/senaiai/unsubscribe" style="color: #2e2e2e; text-decoration: none;">Unsubscribe</a>
+
+
+
+
+
+
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+
+
+
+
+
+
+
+</html>
